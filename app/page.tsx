@@ -74,6 +74,20 @@ const Hero: React.FC = () => {
         </button>
 
       </div>
+      {/* "Under Progress" Flap - Top Right Corner */}
+      <div className="absolute top-0 right-0 overflow-hidden w-40 h-40 z-50 pointer-events-none">
+        <div className="bg-[#d9ff00] text-black font-black text-[10px] uppercase tracking-[0.2em] py-1.5 w-[180px] text-center absolute top-8 -right-12 rotate-45 shadow-xl border-y border-black/10">
+          <span className="inline-block animate-pulse">●</span> Dev In Progress
+        </div>
+      </div>
+
+      {/* Optional: Subtle Status Badge under the Name */}
+      <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mt-4 animate-fade-in">
+        <div className="w-2 h-2 rounded-full bg-[#d9ff00] animate-ping"></div>
+        <span className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">
+          System v2.0 Under Development
+        </span>
+      </div>
     </section>
   );
 };
