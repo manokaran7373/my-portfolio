@@ -88,6 +88,7 @@ const Hero: React.FC = () => {
           System v2.0 Under Development
         </span>
       </div>
+      
     </section>
   );
 };
