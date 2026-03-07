@@ -1,17 +1,16 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from "react";
 
 const Hero: React.FC = () => {
   return (
     <section className="relative min-h-screen w-full bg-[#0a0a0a] flex flex-col items-center justify-center overflow-hidden px-6 py-20">
-
       {/* 1. Subtle Grid Background */}
       <div
         className="absolute inset-0 z-0 opacity-20 pointer-events-none"
         style={{
           backgroundImage: `linear-gradient(#333 1px, transparent 1px), linear-gradient(90deg, #333 1px, transparent 1px)`,
-          backgroundSize: '50px 50px'
+          backgroundSize: "50px 50px",
         }}
       ></div>
 
@@ -21,11 +20,9 @@ const Hero: React.FC = () => {
           <div className="w-5 h-[1.5px] bg-white mb-1"></div>
           <div className="w-5 h-[1.5px] bg-white"></div>
         </div>
-
       </nav>
 
       <div className="relative z-10 flex flex-col items-center max-w-5xl w-full">
-
         {/* 3. Circular Profile with Gradient Background */}
         {/* Updated Image Container: Squircle Style with Animated Gradient Border */}
         <div className="relative mb-10 group">
@@ -34,7 +31,6 @@ const Hero: React.FC = () => {
 
           {/* 2. The Main Image Container (Squircle Shape) */}
           <div className="relative w-44 h-44 md:w-80 md:h-80 bg-[#111] p-[2px] rounded-[60px] overflow-hidden shadow-2xl">
-
             {/* The actual Squircle border effect */}
             <div className="absolute inset-0 bg-gradient-to-tr from-white/20 to-transparent"></div>
 
@@ -55,15 +51,23 @@ const Hero: React.FC = () => {
             Hey, It’s Manokaran kumar.
           </h1>
           <h2 className="text-3xl md:text-6xl font-semibold text-white/90">
-            Python <span className="text-white">Developer</span>
+            Python <span className="text-white">& AI Developer</span>
           </h2>
 
           <div className="pt-4 space-y-2">
             <p className="text-gray-400 text-base md:text-xl max-w-2xl mx-auto leading-relaxed">
-              I’ve been working as a <span className="text-white font-semibold">python developer</span> for 1.8 years.
+              I’ve been working as a{" "}
+              <span className="text-white font-semibold">
+                python & AI developer
+              </span>{" "}
+              for 2 years.
             </p>
             <p className="text-gray-400 text-base md:text-xl font-light">
-              I am based on <span className="text-white font-semibold underline underline-offset-4 decoration-white/20">Chennai</span>.
+              I am based on{" "}
+              <span className="text-white font-semibold underline underline-offset-4 decoration-white/20">
+                Chennai
+              </span>
+              .
             </p>
           </div>
         </div>
@@ -72,7 +76,6 @@ const Hero: React.FC = () => {
         <button className="mt-12 bg-[#e1ff3b] hover:bg-[#c9e62e] text-black font-extrabold py-5 px-14 rounded-sm transition-all transform hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(225,255,59,0.2)] uppercase tracking-wider text-sm">
           Hire me
         </button>
-
       </div>
       {/* "Under Progress" Flap - Top Right Corner */}
       <div className="absolute top-0 right-0 overflow-hidden w-40 h-40 z-50 pointer-events-none">
@@ -88,7 +91,6 @@ const Hero: React.FC = () => {
           System v2.0 Under Development
         </span>
       </div>
-      
     </section>
   );
 };
